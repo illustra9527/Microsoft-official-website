@@ -53,12 +53,12 @@ span {
   }
 }
 
-.swiper-container {
+.swiper {
   width: 100%;
   height: 100%;
 }
 
-.swiper-container .swiper-slide {
+.swiper .swiper-slide {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -72,17 +72,17 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide {
+  .swiper .swiper-slide {
     -ms-flex-wrap: wrap;
         flex-wrap: wrap;
   }
 }
 
-.swiper-container .swiper-slide img {
+.swiper .swiper-slide img {
   width: 100%;
 }
 
-.swiper-container .swiper-slide .banner_contents {
+.swiper .swiper-slide .banner_contents {
   position: absolute;
   width: 88%;
   height: 100%;
@@ -96,7 +96,7 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide .banner_contents {
+  .swiper .swiper-slide .banner_contents {
     width: 100%;
     position: unset;
     background-color: #e6e6e6;
@@ -104,7 +104,7 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide .banner_contents .banner_content {
+  .swiper .swiper-slide .banner_contents .banner_content {
     width: 100%;
     display: -webkit-box;
     display: -ms-flexbox;
@@ -123,13 +123,13 @@ span {
   }
 }
 
-.swiper-container .swiper-slide .banner_contents .banner_content h2 {
+.swiper .swiper-slide .banner_contents .banner_content h2 {
   font-size: 24px;
   color: black;
 }
 
 @media (min-width: 1400px) {
-  .swiper-container .swiper-slide .banner_contents .banner_content h2 {
+  .swiper .swiper-slide .banner_contents .banner_content h2 {
     font-size: 46px;
     font-weight: 600;
     margin-bottom: 15px;
@@ -137,12 +137,12 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide .banner_contents .banner_content h2 {
+  .swiper .swiper-slide .banner_contents .banner_content h2 {
     font-size: 20px;
   }
 }
 
-.swiper-container .swiper-slide .banner_contents .banner_content span {
+.swiper .swiper-slide .banner_contents .banner_content span {
   font-size: 15px;
   color: black;
   margin-bottom: 15px;
@@ -150,12 +150,12 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide .banner_contents .banner_content span {
+  .swiper .swiper-slide .banner_contents .banner_content span {
     margin-bottom: 0px;
   }
 }
 
-.swiper-container .swiper-slide .banner_contents .banner_content a {
+.swiper .swiper-slide .banner_contents .banner_content a {
   padding: 10px 20px;
   background-color: black;
   font-size: 15px;
@@ -163,7 +163,7 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide .banner_contents .iphone {
+  .swiper .swiper-slide .banner_contents .iphone {
     width: 100%;
     display: -webkit-box;
     display: -ms-flexbox;
@@ -182,13 +182,13 @@ span {
   }
 }
 
-.swiper-container .swiper-slide .banner_contents .iphone h2 {
+.swiper .swiper-slide .banner_contents .iphone h2 {
   font-size: 24px;
   color: white;
 }
 
 @media (min-width: 1400px) {
-  .swiper-container .swiper-slide .banner_contents .iphone h2 {
+  .swiper .swiper-slide .banner_contents .iphone h2 {
     font-size: 46px;
     font-weight: 600;
     margin-bottom: 15px;
@@ -196,13 +196,13 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide .banner_contents .iphone h2 {
+  .swiper .swiper-slide .banner_contents .iphone h2 {
     color: black;
     font-size: 20px;
   }
 }
 
-.swiper-container .swiper-slide .banner_contents .iphone span {
+.swiper .swiper-slide .banner_contents .iphone span {
   font-size: 15px;
   color: white;
   margin-bottom: 15px;
@@ -210,13 +210,13 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide .banner_contents .iphone span {
+  .swiper .swiper-slide .banner_contents .iphone span {
     color: black;
     margin-bottom: 0px;
   }
 }
 
-.swiper-container .swiper-slide .banner_contents .iphone a {
+.swiper .swiper-slide .banner_contents .iphone a {
   padding: 10px 20px;
   background-color: #eeeeee;
   font-size: 15px;
@@ -224,7 +224,7 @@ span {
 }
 
 @media (max-width: 760px) {
-  .swiper-container .swiper-slide .banner_contents .iphone a {
+  .swiper .swiper-slide .banner_contents .iphone a {
     background-color: black;
     color: white;
   }
